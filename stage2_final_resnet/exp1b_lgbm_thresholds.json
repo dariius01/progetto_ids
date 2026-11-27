@@ -1,0 +1,323 @@
+{
+  "experiment": "1B_lightgbm_thresholds",
+  "class_names": [
+    "Benign",
+    "Botnet",
+    "Brute_Force",
+    "DoS_DDoS",
+    "Infiltration",
+    "Web_Attacks"
+  ],
+  "results": [
+    {
+      "stage1_model": "LightGBM",
+      "stage1_threshold": 0.1,
+      "stage1_reduction_pct": 35.85318591131882,
+      "throughput_flows_sec": 2913.783136489332,
+      "overall_accuracy": 0.8964550324860368,
+      "overall_macro_f1": 0.8425844248549227,
+      "overall_weighted_f1": 0.8998131327283264,
+      "benign_recall": 0.91815,
+      "infiltration_recall": 0.522,
+      "web_attacks_recall": 0.9623655913978495,
+      "confusion_matrix": [
+        [
+          36726,
+          3,
+          1,
+          8,
+          3230,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2377,
+          0,
+          0,
+          0,
+          2610,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "stage1_model": "LightGBM",
+      "stage1_threshold": 0.12,
+      "stage1_reduction_pct": 37.732816596375244,
+      "throughput_flows_sec": 3011.080133066621,
+      "overall_accuracy": 0.8980622364071583,
+      "overall_macro_f1": 0.8439842649556883,
+      "overall_weighted_f1": 0.900860996272071,
+      "benign_recall": 0.9227,
+      "infiltration_recall": 0.5138,
+      "web_attacks_recall": 0.9623655913978495,
+      "confusion_matrix": [
+        [
+          36908,
+          3,
+          1,
+          6,
+          3052,
+          30
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2418,
+          0,
+          0,
+          0,
+          2569,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "stage1_model": "LightGBM",
+      "stage1_threshold": 0.15,
+      "stage1_reduction_pct": 39.70249629545196,
+      "throughput_flows_sec": 3066.1611628344817,
+      "overall_accuracy": 0.9000569930468483,
+      "overall_macro_f1": 0.8448162434090549,
+      "overall_weighted_f1": 0.9021552626199161,
+      "benign_recall": 0.928375,
+      "infiltration_recall": 0.5036,
+      "web_attacks_recall": 0.956989247311828,
+      "confusion_matrix": [
+        [
+          37135,
+          1,
+          1,
+          6,
+          2828,
+          29
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2469,
+          0,
+          0,
+          0,
+          2518,
+          13
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          178
+        ]
+      ]
+    },
+    {
+      "stage1_model": "LightGBM",
+      "stage1_threshold": 0.18,
+      "stage1_reduction_pct": 41.10908469166762,
+      "throughput_flows_sec": 3059.424848215575,
+      "overall_accuracy": 0.9015160150461644,
+      "overall_macro_f1": 0.8451172521099184,
+      "overall_weighted_f1": 0.9028831274219503,
+      "benign_recall": 0.9336,
+      "infiltration_recall": 0.4874,
+      "web_attacks_recall": 0.956989247311828,
+      "confusion_matrix": [
+        [
+          37344,
+          1,
+          1,
+          5,
+          2621,
+          28
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2550,
+          0,
+          0,
+          0,
+          2437,
+          13
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          178
+        ]
+      ]
+    },
+    {
+      "stage1_model": "LightGBM",
+      "stage1_threshold": 0.2,
+      "stage1_reduction_pct": 41.918385956913255,
+      "throughput_flows_sec": 3139.2312053195474,
+      "overall_accuracy": 0.9026216801550211,
+      "overall_macro_f1": 0.8450624509700441,
+      "overall_weighted_f1": 0.9034192046664355,
+      "benign_recall": 0.937575,
+      "infiltration_recall": 0.475,
+      "web_attacks_recall": 0.956989247311828,
+      "confusion_matrix": [
+        [
+          37503,
+          1,
+          1,
+          5,
+          2462,
+          28
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2612,
+          0,
+          0,
+          0,
+          2375,
+          13
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          178
+        ]
+      ]
+    }
+  ]
+}

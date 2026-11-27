@@ -1,0 +1,21 @@
+# Dataset
+*.csv
+*.parquet
+*.xlsx
+
+# Cartelle contenenti dataset
+dataset/
+datasets/
+CICIDS2018/
+
+# Modelli addestrati
+*.pkl
+*.joblib
+*.pth
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,624 @@
+{
+  "experiment": "1A_infiltration_confidence_threshold",
+  "best_threshold": 0.45,
+  "best_metrics": {
+    "infiltration_confidence_threshold": 0.45,
+    "overall_accuracy": 0.8964664310954064,
+    "overall_macro_f1": 0.8425940854794881,
+    "overall_weighted_f1": 0.8998218398273923,
+    "benign_recall": 0.918175,
+    "infiltration_precision": 0.4469178082191781,
+    "infiltration_recall": 0.522,
+    "infiltration_f1": 0.48154981549815495,
+    "fp_benign_to_infiltration": 3229,
+    "confusion_matrix": [
+      [
+        36727,
+        3,
+        1,
+        8,
+        3229,
+        32
+      ],
+      [
+        0,
+        5000,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9510,
+        489,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        2914,
+        24621,
+        0,
+        5
+      ],
+      [
+        2377,
+        0,
+        0,
+        0,
+        2610,
+        13
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        179
+      ]
+    ]
+  },
+  "all_thresholds": [
+    {
+      "infiltration_confidence_threshold": 0.0,
+      "overall_accuracy": 0.8964550324860368,
+      "overall_macro_f1": 0.8425844248549227,
+      "overall_weighted_f1": 0.8998131327283264,
+      "benign_recall": 0.91815,
+      "infiltration_precision": 0.44684129429892144,
+      "infiltration_recall": 0.522,
+      "infiltration_f1": 0.4815053961811641,
+      "fp_benign_to_infiltration": 3230,
+      "confusion_matrix": [
+        [
+          36726,
+          3,
+          1,
+          8,
+          3230,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2377,
+          0,
+          0,
+          0,
+          2610,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.45,
+      "overall_accuracy": 0.8964664310954064,
+      "overall_macro_f1": 0.8425940854794881,
+      "overall_weighted_f1": 0.8998218398273923,
+      "benign_recall": 0.918175,
+      "infiltration_precision": 0.4469178082191781,
+      "infiltration_recall": 0.522,
+      "infiltration_f1": 0.48154981549815495,
+      "fp_benign_to_infiltration": 3229,
+      "confusion_matrix": [
+        [
+          36727,
+          3,
+          1,
+          8,
+          3229,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2377,
+          0,
+          0,
+          0,
+          2610,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.5,
+      "overall_accuracy": 0.8965006269235153,
+      "overall_macro_f1": 0.8425917803622079,
+      "overall_weighted_f1": 0.8998387038081477,
+      "benign_recall": 0.9183,
+      "infiltration_precision": 0.44711126350077146,
+      "infiltration_recall": 0.5216,
+      "infiltration_f1": 0.48149173820732943,
+      "fp_benign_to_infiltration": 3224,
+      "confusion_matrix": [
+        [
+          36732,
+          3,
+          1,
+          8,
+          3224,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          2379,
+          0,
+          0,
+          0,
+          2608,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.55,
+      "overall_accuracy": 0.9040009118887495,
+      "overall_macro_f1": 0.835249488649812,
+      "overall_weighted_f1": 0.9013193211992928,
+      "benign_recall": 0.953675,
+      "infiltration_precision": 0.5055995629609397,
+      "infiltration_recall": 0.3702,
+      "infiltration_f1": 0.42743332178732246,
+      "fp_benign_to_infiltration": 1809,
+      "confusion_matrix": [
+        [
+          38147,
+          3,
+          1,
+          8,
+          1809,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9510,
+          489,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          3136,
+          0,
+          0,
+          0,
+          1851,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.6,
+      "overall_accuracy": 0.9064288156844865,
+      "overall_macro_f1": 0.8322021049855701,
+      "overall_weighted_f1": 0.9015102778389505,
+      "benign_recall": 0.964725,
+      "infiltration_precision": 0.5426564068250251,
+      "infiltration_recall": 0.3244,
+      "infiltration_f1": 0.40605833020403054,
+      "fp_benign_to_infiltration": 1367,
+      "confusion_matrix": [
+        [
+          38589,
+          3,
+          1,
+          8,
+          1367,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          9510,
+          489,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          3365,
+          0,
+          0,
+          0,
+          1622,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.65,
+      "overall_accuracy": 0.9090049014020289,
+      "overall_macro_f1": 0.8222247906849219,
+      "overall_weighted_f1": 0.8994961926549048,
+      "benign_recall": 0.981475,
+      "infiltration_precision": 0.6282666666666666,
+      "infiltration_recall": 0.2356,
+      "infiltration_f1": 0.3426909090909091,
+      "fp_benign_to_infiltration": 697,
+      "confusion_matrix": [
+        [
+          39259,
+          3,
+          1,
+          8,
+          697,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          9510,
+          489,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          3809,
+          0,
+          0,
+          0,
+          1178,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.7,
+      "overall_accuracy": 0.9094152513393366,
+      "overall_macro_f1": 0.819129710274311,
+      "overall_weighted_f1": 0.8986753610566435,
+      "benign_recall": 0.985025,
+      "infiltration_precision": 0.6588813767670559,
+      "infiltration_recall": 0.2144,
+      "infiltration_f1": 0.32352497359287763,
+      "fp_benign_to_infiltration": 555,
+      "confusion_matrix": [
+        [
+          39401,
+          3,
+          1,
+          8,
+          555,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          9510,
+          489,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          3915,
+          0,
+          0,
+          0,
+          1072,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.75,
+      "overall_accuracy": 0.9089935027926593,
+      "overall_macro_f1": 0.8058963868262948,
+      "overall_weighted_f1": 0.8941412900040338,
+      "benign_recall": 0.99265,
+      "infiltration_precision": 0.7448979591836735,
+      "infiltration_recall": 0.146,
+      "infiltration_f1": 0.24414715719063546,
+      "fp_benign_to_infiltration": 250,
+      "confusion_matrix": [
+        [
+          39706,
+          3,
+          1,
+          8,
+          250,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          9510,
+          489,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          4257,
+          0,
+          0,
+          0,
+          730,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    },
+    {
+      "infiltration_confidence_threshold": 0.8,
+      "overall_accuracy": 0.908936509745811,
+      "overall_macro_f1": 0.8045823577547623,
+      "overall_weighted_f1": 0.8936823971556539,
+      "benign_recall": 0.993275,
+      "infiltration_precision": 0.7567567567567568,
+      "infiltration_recall": 0.14,
+      "infiltration_f1": 0.23628691983122363,
+      "fp_benign_to_infiltration": 225,
+      "confusion_matrix": [
+        [
+          39731,
+          3,
+          1,
+          8,
+          225,
+          32
+        ],
+        [
+          0,
+          5000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          9510,
+          489,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          2914,
+          24621,
+          0,
+          5
+        ],
+        [
+          4287,
+          0,
+          0,
+          0,
+          700,
+          13
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          179
+        ]
+      ]
+    }
+  ],
+  "class_names": [
+    "Benign",
+    "Botnet",
+    "Brute_Force",
+    "DoS_DDoS",
+    "Infiltration",
+    "Web_Attacks"
+  ]
+}

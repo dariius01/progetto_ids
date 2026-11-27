@@ -1,0 +1,77 @@
+{
+  "total_flows": 87730,
+  "filtered_by_stage1": 34831,
+  "analyzed_by_stage2_cnn": 52899,
+  "stage1_reduction_pct": 39.70249629545196,
+  "final_category_counts": {
+    "Benign": 41200,
+    "DoS_DDoS": 25153,
+    "Brute_Force": 12392,
+    "Botnet": 4999,
+    "Infiltration": 3746,
+    "Web_Attacks": 240
+  },
+  "total_elapsed_sec": 70.32641100000183,
+  "cascade_throughput_flows_sec": 1247.4687496849187,
+  "overall_accuracy": 0.9039781146700102,
+  "overall_macro_f1": 0.8316650388898071,
+  "overall_weighted_f1": 0.9015673047795809,
+  "confusion_matrix": [
+    [
+      38087,
+      0,
+      1,
+      12,
+      1856,
+      44
+    ],
+    [
+      0,
+      4999,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      9507,
+      493,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      2882,
+      24647,
+      1,
+      8
+    ],
+    [
+      3099,
+      0,
+      2,
+      1,
+      1888,
+      10
+    ],
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      178
+    ]
+  ],
+  "class_names": [
+    "Benign",
+    "Botnet",
+    "Brute_Force",
+    "DoS_DDoS",
+    "Infiltration",
+    "Web_Attacks"
+  ]
+}

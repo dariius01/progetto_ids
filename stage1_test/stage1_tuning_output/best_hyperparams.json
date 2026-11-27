@@ -1,0 +1,98 @@
+{
+    "LightGBM": {
+        "best_stats": {
+            "roc_auc": 0.9903268300858998,
+            "recall_at_thresh": 0.9896082128640268,
+            "far_at_thresh": 0.23065,
+            "train_time_sec": 20.859986499883235
+        },
+        "best_params": {
+            "subsample_freq": 1,
+            "subsample": 0.9,
+            "reg_alpha": 1.0,
+            "num_leaves": 127,
+            "n_estimators": 400,
+            "min_child_samples": 20,
+            "max_depth": 15,
+            "learning_rate": 0.05,
+            "colsample_bytree": 0.9,
+            "class_weight": "balanced",
+            "random_state": 42,
+            "n_jobs": -1,
+            "verbose": -1
+        }
+    },
+    "XGBoost": {
+        "best_stats": {
+            "roc_auc": 0.985251193169914,
+            "recall_at_thresh": 0.9880578252671276,
+            "far_at_thresh": 0.34795,
+            "train_time_sec": 23.669940900057554
+        },
+        "best_params": {
+            "subsample": 0.9,
+            "reg_lambda": 5.0,
+            "n_estimators": 500,
+            "min_child_weight": 1,
+            "max_depth": 12,
+            "learning_rate": 0.03,
+            "colsample_bytree": 0.8,
+            "eval_metric": "logloss",
+            "tree_method": "hist",
+            "random_state": 42,
+            "n_jobs": -1
+        }
+    },
+    "DecisionTree": {
+        "best_stats": {
+            "roc_auc": 0.9818296742090928,
+            "recall_at_thresh": 0.9837418814163,
+            "far_at_thresh": 0.3569,
+            "train_time_sec": 8.920408200006932
+        },
+        "best_params": {
+            "min_samples_split": 20,
+            "min_samples_leaf": 10,
+            "max_depth": 15,
+            "criterion": "gini",
+            "class_weight": "balanced",
+            "random_state": 42
+        }
+    },
+    "RandomForest": {
+        "best_stats": {
+            "roc_auc": 0.9843499926670857,
+            "recall_at_thresh": 0.981102032264823,
+            "far_at_thresh": 0.29845,
+            "train_time_sec": 94.30392550025135
+        },
+        "best_params": {
+            "n_estimators": 200,
+            "min_samples_split": 10,
+            "min_samples_leaf": 4,
+            "max_features": 0.3,
+            "max_depth": 28,
+            "class_weight": "balanced",
+            "random_state": 42,
+            "n_jobs": -1
+        }
+    },
+    "ExtraTrees": {
+        "best_stats": {
+            "roc_auc": 0.9837451340875759,
+            "recall_at_thresh": 0.9809763251623717,
+            "far_at_thresh": 0.3056,
+            "train_time_sec": 61.64442510018125
+        },
+        "best_params": {
+            "n_estimators": 200,
+            "min_samples_split": 10,
+            "min_samples_leaf": 4,
+            "max_features": 0.3,
+            "max_depth": 30,
+            "class_weight": "balanced",
+            "random_state": 42,
+            "n_jobs": -1
+        }
+    }
+}
